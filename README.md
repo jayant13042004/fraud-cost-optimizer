@@ -3,7 +3,7 @@
 A fraud model plus a scoring API where the **decision threshold is chosen by business cost, not accuracy**.
 Evaluated on the real **IEEE-CIS Fraud Detection** dataset (~590K transactions, 3.5% fraud) with a time-based split.
 
-**Live demo:** `<https://fraud-cost-optimizer-jayant.streamlit.app/>` &nbsp;|&nbsp; **Code:** this repo
+**Live demo:**  [Streamlit App](https://fraud-cost-optimizer-jayant.streamlit.app/); **Code:** this repo
 
 > **Two datasets, on purpose.** All results below are from **IEEE-CIS (real data)**. The live demo and API are served
 > from a model trained on a **simulator** (`fraud/data.py`), because the real model needs ~45 anonymised inputs
