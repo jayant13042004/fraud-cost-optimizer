@@ -1,0 +1,79 @@
+{
+  "features": [
+    "amount",
+    "hour",
+    "channel_online",
+    "merchant_category",
+    "country_mismatch",
+    "card_age_days",
+    "log_amount",
+    "is_night",
+    "card_txn_1h",
+    "card_txn_24h",
+    "card_amt_sum_1h",
+    "secs_since_last",
+    "card_prior_count",
+    "amt_ratio_to_mean",
+    "amt_zscore",
+    "new_device",
+    "new_category"
+  ],
+  "threshold": 0.01869673745993737,
+  "review_cost": 100.0,
+  "model_choice": "none",
+  "trained_days": [
+    0,
+    80
+  ],
+  "currency": "INR",
+  "test_metrics": {
+    "pr_auc": 0.5952659291328873,
+    "cost_saving_pct": 80.25385915756414
+  },
+  "psi_bin_edges": {
+    "amount": [
+      -Infinity,
+      182.03600000000003,
+      272.898,
+      367.63100000000003,
+      470.82599999999996,
+      594.975,
+      748.56,
+      953.9430000000001,
+      1297.15,
+      1946.8820000000017,
+      Infinity
+    ],
+    "amt_ratio_to_mean": [
+      -Infinity,
+      0.312859423525762,
+      0.42911068426710286,
+      0.5399014933793217,
+      0.6554823773856459,
+      0.7863904815067397,
+      0.9481723679276808,
+      1.1505549936103021,
+      1.4527757422418366,
+      2.0160635432599445,
+      Infinity
+    ],
+    "card_txn_1h": [
+      -Infinity,
+      1.0,
+      Infinity
+    ],
+    "hour": [
+      -Infinity,
+      6.685055555555557,
+      11.356388888888889,
+      13.057611111111111,
+      14.408888888888889,
+      15.587916666666667,
+      16.720222222222223,
+      17.92813888888889,
+      19.266000000000002,
+      21.052777777777777,
+      Infinity
+    ]
+  }
+}

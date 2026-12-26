@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+artifacts/
+artifacts_*/
+artifacts_ieee/
+reports/
+reports_run*/
+*.zip
